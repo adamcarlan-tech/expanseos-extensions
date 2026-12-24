@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "extensions": {
+    "ubol": {
+      "amo": "ublock-origin-lite",
+      "github": "uBlockOrigin/uBOL-home",
+      "asset": "uBOLite_*.safari.zip"
+    },
+    "adguard": {
+      "amo": "adguard-adblocker",
+      "github": "AdguardTeam/AdguardBrowserExtension",
+      "asset": "chrome-mv3.zip"
+    },
+    "ghostery": {
+      "amo": "ghostery",
+      "github": "ghostery/ghostery-extension",
+      "asset": "ghostery-chromium-*.zip"
+    },
+    "duckduckgo": {
+      "amo": "duckduckgo-for-firefox",
+      "github": "duckduckgo/duckduckgo-privacy-extension",
+      "asset": "chrome-release-*.zip"
+    },
+    "bitwarden": {
+      "amo": "bitwarden-password-manager",
+      "github": "bitwarden/clients",
+      "asset": "oss-dist-firefox-*.zip"
+    },
+    "proton-pass": {
+      "amo": "proton-pass"
+    },
+    "dark-reader": {
+      "amo": "darkreader",
+      "github": "darkreader/darkreader",
+      "asset": "darkreader-chrome-mv3.zip"
+    },
+    "consent-o-matic": {
+      "amo": "consent-o-matic",
+      "github": "cavi-au/Consent-O-Matic",
+      "asset": "consent-o-matic-v*-unpacked-release-chromium.zip"
+    },
+    "video-speed": {
+      "github": "igrigorik/videospeed",
+      "asset": "videospeed-*.zip"
+    },
+    "obsidian-clipper": {
+      "amo": "web-clipper-obsidian",
+      "github": "obsidianmd/obsidian-clipper",
+      "asset": "obsidian-web-clipper-*-chrome.zip"
+    },
+    "refined-github": {
+      "amo": "refined-github-",
+      "github": "refined-github/refined-github",
+      "asset": "refined-github-*-for-local-testing-only.zip"
+    }
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "version": 1,
+  "featured": [
+    "nordpass",
+    "ubol",
+    "adguard",
+    "dark-reader"
+  ],
+  "extensions": [
+    {
+      "id": "ubol",
+      "name": "uBlock Origin Lite",
+      "author": "Raymond Hill",
+      "summary": "Blocks ads and trackers on every page, with no setup.",
+      "version": "2026.1223.54",
+      "zipURL": "ubol-2026.1223.54.zip",
+      "sha256": "0ff133daecc4a1a7df10e25f7537af6fbec224460163c72fb53182c03149094c",
+      "permissions": [
+        "activeTab",
+        "alarms",
+        "declarativeNetRequest",
+        "declarativeNetRequestWithHostAccess",
+        "scripting",
+        "storage",
+        "unlimitedStorage"
+      ],
+      "hostPermissions": [
+        "<all_urls>"
+      ],
+      "iconURL": "ubol.png",
+      "description": "uBlock Origin Lite blocks ads, trackers and known malware sites as pages load. It works from built-in filter lists, so there's nothing to set up and pages stay fast. Use its button in the toolbar to change how strictly it blocks on a site, or turn it off for a site that breaks.",
+      "homepage": "https://github.com/uBlockOrigin/uBOL-home",
+      "license": "GPL-3.0",
+      "sourceURL": "https://github.com/uBlockOrigin/uBOL-home",
+      "rating": {
+        "average": 4.83,
+        "count": 41,
+        "source": "firefox-addons"
+      },
+      "category": "privacy"
+    },
+    {
+      "id": "adguard",
+      "name": "AdGuard AdBlocker",
+      "author": "Adguard Software Ltd",
+      "summary": "Blocks ads, trackers and pop-ups on the sites you visit.",
+      "version": "5.6.4.15",
+      "zipURL": "adguard-5.6.4.15.zip",
+      "sha256": "b949c5ec6dc76f08e881e4913c0d4b7047e7abbd004e1dd2fe90c4a04afcc1cb",
+      "permissions": [
+        "tabs",
+        "webRequest",
+        "webNavigation",
+        "storage",
+        "unlimitedStorage",
+        "contextMenus",
+        "cookies",
+        "declarativeNetRequest",
+        "declarativeNetRequestFeedback",
+        "scripting"
+      ],
+      "hostPermissions": [
+        "<all_urls>"
+      ],
+      "iconURL": "adguard.png",
+      "description": "AdGuard blocks ads, trackers and annoying pop-ups as pages load, using its own filter lists. Use its button in the toolbar to see the site you're on and turn protection off for a site that breaks, or pause it everywhere. The browser holds fewer filter rules at once than a computer does, so AdGuard may switch on fewer of its filter lists here.",
+      "homepage": "https://adguard.com",
+      "license": "LGPL-3.0",
+      "sourceURL": "https://github.com/AdguardTeam/AdguardBrowserExtension",
+      "rating": {
+        "average": 4.64,
+        "count": 7054,
+        "source": "firefox-addons"
+      },
+      "category": "privacy"
+    },
+    {
+      "id": "ghostery",
+      "name": "Ghostery",
+      "author": "Ghostery GmbH",
+      "summary": "Blocks ads and trackers, and shows who tracks you on each site.",
+      "version": "10.6.18",
+      "zipURL": "ghostery-10.6.18.zip",
+      "sha256": "4de6ee2b2e71fc998fca27acdaf974508cabd88a984ef80fb356ec5474fe601e",
+      "permissions": [
+        "alarms",
+        "contextMenus",
+        "cookies",
+        "declarativeNetRequest",
+        "declarativeNetRequestFeedback",
+        "webNavigation",
+        "storage",
+        "scripting",
+        "tabs",
+        "activeTab",
+        "webRequest"
+      ],
+      "hostPermissions": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "iconURL": "ghostery.png",
+      "description": "Ghostery blocks ads and trackers as pages load and shows which companies tried to track you on the site you're on. Use its button in the toolbar to see the list, or pause it on a site that breaks.",
+      "homepage": "https://www.ghostery.com",
+      "license": "GPL-3.0",
+      "sourceURL": "https://github.com/ghostery/ghostery-extension",
+      "rating": {
+        "average": 4.43,
+        "count": 5830,
+        "source": "firefox-addons"
+      },
+      "category": "privacy"
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo Privacy Essentials",
+      "author": "DuckDuckGo",
+      "summary": "Blocks hidden trackers and moves sites to secure connections.",
+      "version": "2026.12.4",
+      "zipURL": "duckduckgo-2026.12.4.zip",
+      "sha256": "647bdbd6b529fddff28fe620198aadd65cbce2781ea00979ca28e6e151589210",
+      "permissions": [
+        "activeTab",
+        "alarms",
+        "contextMenus",
+        "declarativeNetRequest",
+        "declarativeNetRequestFeedback",
+        "scripting",
+        "storage",
+        "tabs",
+        "webRequest",
+        "webNavigation",
+        "cookies"
+      ],
+      "hostPermissions": [
+        "*://*/*"
+      ],
+      "iconURL": "duckduckgo.png",
+      "description": "DuckDuckGo Privacy Essentials blocks hidden trackers from the companies that follow you from site to site, and moves pages to secure connections where it can. Use its button in the toolbar to see what it blocked on a site, or turn its protections off for a site that breaks.",
+      "homepage": "https://duckduckgo.com/app",
+      "license": "Apache-2.0",
+      "sourceURL": "https://github.com/duckduckgo/duckduckgo-privacy-extension",
+      "rating": {
+        "average": 4.34,
+        "count": 2374,
+        "source": "firefox-addons"
+      },
+      "category": "privacy"
+    },
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden",
+      "author": "Bitwarden Inc.",
+      "summary": "Fills your saved passwords from your Bitwarden vault.",
+      "version": "2026.11.2",
+      "zipURL": "bitwarden-2026.11.2.zip",
+      "sha256": "03df48913326493f68fe0198ff97dc4746d0864eb2e169029d5e55d607841c02",
+      "permissions": [
+        "alarms",
+        "clipboardWrite",
+        "contextMenus",
+        "storage",
+        "tabs",
+        "unlimitedStorage",
+        "webNavigation",
+        "webRequest"
+      ],
+      "hostPermissions": [
+        "<all_urls>"
+      ],
+      "iconURL": "bitwarden.png",
+      "description": "Bitwarden is a free, open-source password manager. Sign in with your Bitwarden account to fill saved passwords on login pages, create strong new ones, and keep them in sync with your other devices.",
+      "homepage": "https://bitwarden.com",
+      "license": "GPL-3.0",
+      "sourceURL": "https://github.com/bitwarden/clients",
+      "passwordManager": true,
+      "rating": {
+        "average": 4.58,
+        "count": 9413,
+        "source": "firefox-addons"
+      },
+      "category": "passwords"
+    },
+    {
+      "id": "proton-pass",
+      "name": "Proton Pass",
+      "author": "Proton AG",
+      "summary": "Fills your saved passwords from your Proton Pass vault.",
+      "version": "1.46.0",
+      "zipURL": "proton-pass-1.46.0.zip",
+      "sha256": "bf85ce76f488bc8114d04659ea3318af2a89aa464c166309244b84cc1778c46d",
+      "permissions": [
+        "activeTab",
+        "alarms",
+        "scripting",
+        "storage",
+        "unlimitedStorage",
+        "webNavigation",
+        "webRequest"
+      ],
+      "hostPermissions": [
+        "https://*/*",
+        "http://*/*"
+      ],
+      "iconURL": "proton-pass.png",
+      "description": "Proton Pass is a free, open-source password manager from Proton. Sign in with your Proton account to fill saved passwords on login pages, create strong new ones, and keep them in sync with your other devices.",
+      "homepage": "https://proton.me/pass",
+      "license": "GPL-3.0",
+      "sourceURL": "https://github.com/ProtonMail/WebClients",
+      "passwordManager": true,
+      "rating": {
+        "average": 4.78,
+        "count": 3863,
+        "source": "firefox-addons"
+      },
+      "category": "passwords"
+    },
+    {
+      "id": "nordpass",
+      "name": "NordPass",
+      "author": "Nord Security",
+      "summary": "Fills your saved passwords from your NordPass vault.",
+      "description": "NordPass is a password manager from Nord Security, the makers of NordVPN. Sign in with your Nord Account to fill saved passwords on login pages, save new ones, and keep them in sync with your other devices. ExpanseOS downloads it straight from Firefox Add-ons; it is not hosted in this list.",
+      "version": "7.14.7",
+      "zipURL": "https://addons.mozilla.org/firefox/downloads/file/5408554/nordpass_password_management-7.14.7.xpi",
+      "sha256": "4ab03517930c508f260d58861da340c1dea963a2b1093f3c1ac811bfe9d44861",
+      "permissions": [
+        "alarms",
+        "contextMenus",
+        "idle",
+        "privacy",
+        "storage",
+        "tabs",
+        "webNavigation",
+        "webRequest",
+        "scripting",
+        "webRequestAuthProvider"
+      ],
+      "hostPermissions": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "iconURL": "https://addons.mozilla.org/user-media/addon_icons/2809/2809477-64.png?modified=5bd0ac3f",
+      "homepage": "https://nordpass.com",
+      "license": "Proprietary",
+      "passwordManager": true,
+      "category": "passwords",
+      "rating": {
+        "average": 4.04,
+        "count": 1170,
+        "source": "firefox-addons"
+      }
+    },
+    {
+      "id": "dark-reader",
+      "name": "Dark Reader",
+      "author": "Alexander Shutau",
+      "summary": "Gives every website a dark theme.",
+      "version": "4.9.138",
+      "zipURL": "dark-reader-4.9.138.zip",
+      "sha256": "2384a498bc849df62a53b6373a8710c0f2be4ac8f6e5f8da6e9b7d49fddae7d2",
+      "permissions": [
+        "alarms",
+        "contextMenus",
+        "scripting",
+        "storage"
+      ],
+      "hostPermissions": [
+        "*://*/*"
+      ],
+      "iconURL": "dark-reader.png",
+      "description": "Dark Reader gives websites a dark theme by adjusting their colors as they load. Use its button in the toolbar to change brightness and contrast, or turn it off for a site.",
+      "homepage": "https://darkreader.org",
+      "license": "MIT",
+      "sourceURL": "https://github.com/darkreader/darkreader",
+      "rating": {
+        "average": 4.48,
+        "count": 7015,
+        "source": "firefox-addons"
+      },
+      "category": "appearance"
+    },
+    {
+      "id": "consent-o-matic",
+      "name": "Consent-O-Matic",
+      "author": "CAVI, Aarhus University",
+      "summary": "Answers cookie consent pop-ups for you.",
+      "version": "1.1.5",
+      "zipURL": "consent-o-matic-1.1.5.zip",
+      "sha256": "7dcb11e18d6d48e21e9be3638cce950b6efe4a0da76c8897d8ef380aec8790c9",
+      "permissions": [
+        "activeTab",
+        "storage",
+        "tabs"
+      ],
+      "hostPermissions": [
+        "<all_urls>"
+      ],
+      "iconURL": "consent-o-matic.png",
+      "description": "Consent-O-Matic recognizes common cookie consent pop-ups and answers them the way you choose, so you don't have to click through them on every site. Set your preferences once, and it fills in or dismisses the dialog as pages load.",
+      "homepage": "https://consentomatic.au.dk",
+      "license": "MIT",
+      "sourceURL": "https://github.com/cavi-au/Consent-O-Matic",
+      "rating": {
+        "average": 4.31,
+        "count": 409,
+        "source": "firefox-addons"
+      },
+      "category": "privacy"
+    },
+    {
+      "id": "video-speed",
+      "name": "Video Speed Controller",
+      "author": "Ilya Grigorik",
+      "summary": "Speeds up, slows down and rewinds any video.",
+      "version": "0.12.0",
+      "zipURL": "video-speed-0.12.0.zip",
+      "sha256": "900936532e445a0a2c43abd4b8162109fab9f7cff1371fa2e809af5414ee8ad4",
+      "permissions": [
+        "storage"
+      ],
+      "hostPermissions": [
+        "*://*/*"
+      ],
+      "iconURL": "video-speed.png",
+      "description": "Video Speed Controller adds a small overlay to videos so you can change the playback speed, skip ahead or jump back with a click or a keyboard shortcut. It works on most sites that play video.",
+      "homepage": "https://github.com/igrigorik/videospeed",
+      "license": "MIT",
+      "sourceURL": "https://github.com/igrigorik/videospeed",
+      "category": "video"
+    },
+    {
+      "id": "obsidian-clipper",
+      "name": "Obsidian Web Clipper",
+      "author": "Obsidian",
+      "summary": "Saves web pages to your Obsidian vault.",
+      "version": "1.8.6",
+      "zipURL": "obsidian-clipper-1.8.6.zip",
+      "sha256": "54d04b2799da062ce2d54858ff53f6301f357ad1b286232e7db1fa0c127552e0",
+      "permissions": [
+        "activeTab",
+        "clipboardWrite",
+        "contextMenus",
+        "declarativeNetRequest",
+        "scripting",
+        "storage"
+      ],
+      "hostPermissions": [
+        "<all_urls>"
+      ],
+      "iconURL": "obsidian-clipper.png",
+      "description": "Obsidian Web Clipper saves the page you're reading, or just the part you select, into your Obsidian notes as clean Markdown. Open its button in the toolbar to choose what to clip and where it goes.",
+      "homepage": "https://obsidian.md/clipper",
+      "license": "MIT",
+      "sourceURL": "https://github.com/obsidianmd/obsidian-clipper",
+      "rating": {
+        "average": 4.89,
+        "count": 302,
+        "source": "firefox-addons"
+      },
+      "category": "productivity"
+    },
+    {
+      "id": "refined-github",
+      "name": "Refined GitHub",
+      "author": "Refined GitHub",
+      "summary": "Adds handy touches to GitHub.",
+      "version": "26.12.12",
+      "zipURL": "refined-github-26.12.12.zip",
+      "sha256": "b49718a1f11a5d834081a5ea48d0294fc55dee7405dfdd2913da666e1fc4a91a",
+      "permissions": [
+        "activeTab",
+        "alarms",
+        "contextMenus",
+        "scripting",
+        "storage"
+      ],
+      "hostPermissions": [
+        "https://github.com/*",
+        "https://api.github.com/*"
+      ],
+      "iconURL": "refined-github.png",
+      "description": "Refined GitHub adds small, useful features to the GitHub website, like one-click fixes for merge conflicts, extra links and tidier pages. It works only on github.com.",
+      "homepage": "https://github.com/refined-github/refined-github",
+      "license": "MIT",
+      "sourceURL": "https://github.com/refined-github/refined-github",
+      "rating": {
+        "average": 4.87,
+        "count": 205,
+        "source": "firefox-addons"
+      },
+      "category": "productivity"
+    }
+  ]
+}

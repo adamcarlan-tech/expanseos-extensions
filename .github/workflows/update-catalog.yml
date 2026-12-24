@@ -1,0 +1,84 @@
+# Daily catalog check: refreshes store ratings and looks for new upstream versions (tools/update.py).
+# Each new version gets its own pull request on `catalog-update/<id>-<version>` (never force-pushed; skipped while that
+# branch exists). Rating changes share one pull request on `catalog-ratings`, which only ever holds ratings and is
+# force-pushed. Nothing is ever pushed to main. A version bump needs a test in ExpanseOS before merging.
+# Repository setting needed once: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests".
+name: Update catalog
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-catalog
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Look for changes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          token="$(openssl rand -hex 16)"
+          echo "::stop-commands::$token"
+          python3 -I tools/update.py plan "$RUNNER_TEMP/plan.json"
+          echo "::$token::"
+
+      - name: Open pull requests
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          plan="$RUNNER_TEMP/plan.json"
+          body="$RUNNER_TEMP/pr-body.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          fresh() { git checkout -q --detach main && git reset -q --hard main && git clean -qfd; }
+          quiet() { local t rc=0; t="$(openssl rand -hex 16)"; echo "::stop-commands::$t"; "$@" || rc=$?; echo "::$t::"; return $rc; }
+
+          # One pull request per new version; an existing branch (open PR or not yet deleted) is left alone.
+          python3 -I -c 'import json,sys; [print(b["id"], b["version"]) for b in json.load(open(sys.argv[1]))["bumps"]]' "$plan" |
+          while read -r id version; do
+            branch="catalog-update/${id}-${version}"
+            if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+              echo "$branch already exists; skipped"; continue
+            fi
+            fresh
+            git switch -q -c "$branch"
+            quiet python3 -I tools/update.py bump "$id" "$plan" "$body"
+            git add -A -- index.json '*.zip'
+            git commit -q -m "Catalog update: ${id} ${version} (test in ExpanseOS before merging)"
+            git push -q origin "$branch"
+            gh pr create --base main --head "$branch" --title "Catalog update: ${id} ${version} (test in ExpanseOS before merging)" --body-file "$body"
+          done
+
+          # Ratings: one shared branch that never holds a version bump, so it may be force-pushed.
+          if python3 -I -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1]))["ratings"] else 1)' "$plan"; then
+            fresh
+            git switch -q -C catalog-ratings
+            quiet python3 -I tools/update.py ratings "$plan" "$body"
+            git add -A -- index.json
+            git commit -q -m "Catalog update: ratings"
+            git push -q --force origin catalog-ratings
+            if [ -n "$(gh pr list --head catalog-ratings --state open --json number --jq '.[].number')" ]; then
+              gh pr edit catalog-ratings --title "Catalog update: ratings" --body-file "$body"
+            else
+              gh pr create --base main --head catalog-ratings --title "Catalog update: ratings" --body-file "$body"
+            fi
+          fi
