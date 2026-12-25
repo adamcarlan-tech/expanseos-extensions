@@ -34,7 +34,7 @@
       "sourceURL": "https://github.com/uBlockOrigin/uBOL-home",
       "rating": {
         "average": 4.83,
-        "count": 41,
+        "count": 42,
         "source": "firefox-addons"
       },
       "category": "privacy"
@@ -69,7 +69,7 @@
       "sourceURL": "https://github.com/AdguardTeam/AdguardBrowserExtension",
       "rating": {
         "average": 4.64,
-        "count": 7054,
+        "count": 7057,
         "source": "firefox-addons"
       },
       "category": "privacy"
@@ -106,7 +106,7 @@
       "sourceURL": "https://github.com/ghostery/ghostery-extension",
       "rating": {
         "average": 4.43,
-        "count": 5830,
+        "count": 5832,
         "source": "firefox-addons"
       },
       "category": "privacy"
@@ -176,7 +176,7 @@
       "passwordManager": true,
       "rating": {
         "average": 4.58,
-        "count": 9413,
+        "count": 9415,
         "source": "firefox-addons"
       },
       "category": "passwords"
@@ -210,7 +210,7 @@
       "passwordManager": true,
       "rating": {
         "average": 4.78,
-        "count": 3863,
+        "count": 3873,
         "source": "firefox-addons"
       },
       "category": "passwords"
@@ -275,7 +275,7 @@
       "sourceURL": "https://github.com/darkreader/darkreader",
       "rating": {
         "average": 4.48,
-        "count": 7015,
+        "count": 7016,
         "source": "firefox-addons"
       },
       "category": "appearance"
