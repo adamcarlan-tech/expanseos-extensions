@@ -365,9 +365,9 @@
       "name": "Refined GitHub",
       "author": "Refined GitHub",
       "summary": "Adds handy touches to GitHub.",
-      "version": "26.12.12",
-      "zipURL": "refined-github-26.12.12.zip",
-      "sha256": "b49718a1f11a5d834081a5ea48d0294fc55dee7405dfdd2913da666e1fc4a91a",
+      "version": "26.12.26",
+      "zipURL": "refined-github-26.12.26.zip",
+      "sha256": "753cd29c129717bc195dbbe39b1471abbce798b38540d32917548816c388f1c8",
       "permissions": [
         "activeTab",
         "alarms",
