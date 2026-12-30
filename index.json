@@ -152,9 +152,9 @@
       "name": "Bitwarden",
       "author": "Bitwarden Inc.",
       "summary": "Fills your saved passwords from your Bitwarden vault.",
-      "version": "2026.11.2",
-      "zipURL": "bitwarden-2026.11.2.zip",
-      "sha256": "03df48913326493f68fe0198ff97dc4746d0864eb2e169029d5e55d607841c02",
+      "version": "2026.11.3",
+      "zipURL": "bitwarden-2026.11.3.zip",
+      "sha256": "6d51c75f4662cc7387528d17b970e44aa31e6db569be449c9691612db0e0f0f4",
       "permissions": [
         "alarms",
         "clipboardWrite",
