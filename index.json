@@ -79,9 +79,9 @@
       "name": "Ghostery",
       "author": "Ghostery GmbH",
       "summary": "Blocks ads and trackers, and shows who tracks you on each site.",
-      "version": "10.6.18",
-      "zipURL": "ghostery-10.6.18.zip",
-      "sha256": "4de6ee2b2e71fc998fca27acdaf974508cabd88a984ef80fb356ec5474fe601e",
+      "version": "10.6.19",
+      "zipURL": "ghostery-10.6.19.zip",
+      "sha256": "925ec7ba9fd2055248ecc09377a33b72f428b23f27d4f10a357b5855dfcf14cc",
       "permissions": [
         "alarms",
         "contextMenus",
