@@ -33,8 +33,8 @@
       "license": "GPL-3.0",
       "sourceURL": "https://github.com/uBlockOrigin/uBOL-home",
       "rating": {
-        "average": 4.83,
-        "count": 41,
+        "average": 4.84,
+        "count": 44,
         "source": "firefox-addons"
       },
       "category": "privacy"
@@ -69,7 +69,7 @@
       "sourceURL": "https://github.com/AdguardTeam/AdguardBrowserExtension",
       "rating": {
         "average": 4.64,
-        "count": 7054,
+        "count": 7065,
         "source": "firefox-addons"
       },
       "category": "privacy"
@@ -106,7 +106,7 @@
       "sourceURL": "https://github.com/ghostery/ghostery-extension",
       "rating": {
         "average": 4.43,
-        "count": 5830,
+        "count": 5839,
         "source": "firefox-addons"
       },
       "category": "privacy"
@@ -142,7 +142,7 @@
       "sourceURL": "https://github.com/duckduckgo/duckduckgo-privacy-extension",
       "rating": {
         "average": 4.34,
-        "count": 2374,
+        "count": 2375,
         "source": "firefox-addons"
       },
       "category": "privacy"
@@ -176,7 +176,7 @@
       "passwordManager": true,
       "rating": {
         "average": 4.58,
-        "count": 9413,
+        "count": 9418,
         "source": "firefox-addons"
       },
       "category": "passwords"
@@ -210,7 +210,7 @@
       "passwordManager": true,
       "rating": {
         "average": 4.78,
-        "count": 3863,
+        "count": 3902,
         "source": "firefox-addons"
       },
       "category": "passwords"
@@ -275,7 +275,7 @@
       "sourceURL": "https://github.com/darkreader/darkreader",
       "rating": {
         "average": 4.48,
-        "count": 7015,
+        "count": 7025,
         "source": "firefox-addons"
       },
       "category": "appearance"
@@ -303,7 +303,7 @@
       "sourceURL": "https://github.com/cavi-au/Consent-O-Matic",
       "rating": {
         "average": 4.31,
-        "count": 409,
+        "count": 410,
         "source": "firefox-addons"
       },
       "category": "privacy"
@@ -355,7 +355,7 @@
       "sourceURL": "https://github.com/obsidianmd/obsidian-clipper",
       "rating": {
         "average": 4.89,
-        "count": 302,
+        "count": 305,
         "source": "firefox-addons"
       },
       "category": "productivity"
