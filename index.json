@@ -12,9 +12,9 @@
       "name": "uBlock Origin Lite",
       "author": "Raymond Hill",
       "summary": "Blocks ads and trackers on every page, with no setup.",
-      "version": "2026.1223.54",
-      "zipURL": "ubol-2026.1223.54.zip",
-      "sha256": "0ff133daecc4a1a7df10e25f7537af6fbec224460163c72fb53182c03149094c",
+      "version": "2027.101.1756",
+      "zipURL": "ubol-2027.101.1756.zip",
+      "sha256": "feab9baabc36f5b6c6bcb86f9ca4f5a67dfde8ea3bdc38535ed0c2ea332d7c2c",
       "permissions": [
         "activeTab",
         "alarms",
